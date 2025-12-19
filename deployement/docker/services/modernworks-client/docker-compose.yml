@@ -1,7 +1,7 @@
 
 networks:
   proxy:
-    name: nginx-proxy
+    name: proxy-net
     external: true
 services:
   modernworks-client-proxy:
